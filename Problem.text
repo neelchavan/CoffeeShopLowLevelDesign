@@ -1,0 +1,14 @@
+PROBLEM STATEMENT:
+------------------
+Design a Coffee Shop Ordering System that allows customers to order beverages with
+customizable add-ons. The system should track orders and notify relevant stakeholders
+(customers, kitchen, billing) about order status changes.
+
+REQUIREMENTS:
+-------------
+1. Support multiple beverage types: Espresso, Latte, Cappuccino, Tea - DONE
+2. Allow customers to add customizations: Milk, Sugar, Whipped Cream, Caramel - DONE
+3. Calculate total cost dynamically based on beverage and add-ons - DONE
+4. Track order status: PLACED -> PREPARING -> READY -> DELIVERED
+5. Notify multiple systems when order status changes
+6. Manage all orders through a centralized system
